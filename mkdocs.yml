@@ -1,0 +1,9 @@
+site_name: Proyecto Intermodular
+
+theme:
+  name: material
+  language: es
+
+nav:
+  - Inicio: index.md
+  - Entorno tecnológico: entorno-tecnologico.md
