@@ -1,17 +1,27 @@
-# Welcome to MkDocs
+# Proyecto Intermodular ASIR
 
-For full documentation visit [mkdocs.org](https://www.mkdocs.org).
+## Centro de competiciones eSports
 
-## Commands
+Este proyecto tiene como finalidad diseñar la infraestructura
+informática de un centro dedicado a la organización de
+torneos y competiciones de videojuegos.
 
-* `mkdocs new [dir-name]` - Create a new project.
-* `mkdocs serve` - Start the live-reloading docs server.
-* `mkdocs build` - Build the documentation site.
-* `mkdocs -h` - Print help message and exit.
+## Características del proyecto
 
-## Project layout
+- 20 ordenadores destinados a competiciones.
+- 2 servidores.
+- 2 equipos de administración.
+- Red de alta velocidad y baja latencia.
+- Gestión de participantes y torneos.
+- Seguridad informática.
+- Retransmisión de competiciones.
 
-    mkdocs.yml    # The configuration file.
-    docs/
-        index.md  # The documentation homepage.
-        ...       # Other markdown pages, images and other files.
+## Documentación del proyecto
+
+- [Introducción y planteamiento del reto](01_introduccion.md)
+- [Entorno tecnológico](entorno-tecnologico.md)
+
+## Estado del proyecto
+
+Actualmente, el proyecto se encuentra en la fase de
+planteamiento, análisis y planificación de la infraestructura.

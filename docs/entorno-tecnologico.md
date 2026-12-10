@@ -2,27 +2,48 @@
 
 ## 1. Sistemas operativos
 
-Pendiente de definir.
+- Windows 11: ordenadores de los jugadores.
+- Windows Server: administración de usuarios y recursos.
+- Debian: alojamiento de servicios y aplicaciones.
 
 ## 2. Herramientas de desarrollo y administración
 
-Actualmente se utilizan las siguientes herramientas:
-
-- Git: control de versiones.
-- GitHub: almacenamiento del repositorio.
 - Visual Studio Code: edición de archivos.
-- Python: ejecución de MkDocs.
-- MkDocs Material: generación de la web de documentación.
+- Git y GitHub: control de versiones.
+- MkDocs Material: documentación del proyecto.
+- VMware Workstation: virtualización de sistemas.
+- Cisco Packet Tracer: diseño y simulación de redes.
+- Wireshark: análisis del tráfico de red.
 
 ## 3. Tecnologías previstas
 
-Pendiente de definir según las necesidades del proyecto.
+- Ethernet: conexión de los equipos mediante cable.
+- VLAN: separación de las redes del centro.
+- MariaDB: gestión de datos de participantes y torneos.
+- OBS Studio: retransmisión de competiciones.
 
 ## 4. Servicios y componentes
 
-Pendiente de definir.
+- Servidor DHCP.
+- Servidor DNS.
+- Servidor de videojuegos.
+- Servidor web.
+- Base de datos.
+- Cortafuegos.
+- Sistema de copias de seguridad.
+- Sistema de monitorización.
 
 ## 5. Observaciones y decisiones técnicas
 
-Las decisiones técnicas se establecerán una vez
-definidos los objetivos y requisitos del proyecto.
+Se plantea una infraestructura compuesta por
+20 ordenadores gaming, 2 servidores y 2 equipos
+de administración.
+
+Se priorizará la estabilidad de la red, la baja
+latencia, la seguridad y la eficiencia energética.
+
+La infraestructura se comprobará mediante máquinas
+virtuales y herramientas de simulación.
+
+Las tecnologías propuestas podrán modificarse
+según las necesidades del proyecto.

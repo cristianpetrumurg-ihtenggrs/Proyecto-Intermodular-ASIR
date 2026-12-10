@@ -6,4 +6,5 @@ theme:
 
 nav:
   - Inicio: index.md
+  - Introducción: 01_introduccion.md
   - Entorno tecnológico: entorno-tecnologico.md
